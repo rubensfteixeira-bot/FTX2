@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de TMB e Dieta IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de TMB e Dieta IA</h1>
+        
+        <form id="tmb-form">
+            <h2>Calcule sua Taxa Metabólica Basal</h2>
+            <input type="number" id="idade" placeholder="Idade" required>
+            <input type="number" id="peso" placeholder="Peso (kg)" required>
+            <input type="number" id="altura" placeholder="Altura (cm)" required>
+            <select id="sexo" required>
+                <option value="">Selecione o sexo</option>
+                <option value="masculino">Masculino</option>
+                <option value="feminino">Feminino</option>
+            </select>
+            <button type="submit">Calcular TMB</button>
+        </form>
+
+        <div id="resultado-tmb" style="display: none;">
+            <h2>Sua Taxa Metabólica Basal</h2>
+            <p id="tmb-valor"></p>
+            
+            <h3>Gerar Dieta com IA</h3>
+            <select id="objetivo">
+                <option value="emagrecimento">Emagrecimento</option>
+                <option value="ganho_massa">Ganho de Massa Magra</option>
+            </select>
+            <button id="gerar-dieta">Gerar Dieta</button>
+        </div>
+
+        <div id="dieta-resultado" style="display: none;">
+            <h2>Sua Dieta Personalizada</h2>
+            <pre id="dieta-texto"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
